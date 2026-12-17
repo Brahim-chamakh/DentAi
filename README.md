@@ -237,22 +237,20 @@ uvicorn api.main:app --reload              # REST API: /health, /chat, /summary/
 
 | Path | Contents | Owner |
 |---|---|---|
-| `data/corpus/`, `data/dt_corpus/` | clinic documents, transformation-framework corpus | Nutesh (RAG lead) |
-| `data/templates/` | confirmation, reminder, summary, triage script | Ibrahim (Agents lead) |
-| `dentai/rag/` | chunking, ingest, hybrid retriever, query rewriting | Nutesh (RAG lead) |
-| `dentai/agents/`, `dentai/orchestrator.py`, `dentai/tools/` | agents (Booking, Triage, Chat), pipeline, calendar tools | Ibrahim (Agents lead) |
+| `data/corpus/`, `data/dt_corpus/` | clinic documents, transformation-framework corpus | RAG lead |
+| `data/templates/` | confirmation, reminder, summary, triage script | Brahim (Agents lead) |
+| `dentai/rag/` | chunking, ingest, hybrid retriever, query rewriting | RAG lead |
+| `dentai/agents/`, `dentai/orchestrator.py`, `dentai/tools/` | agents (Booking, Triage, Chat), pipeline, calendar tools | Brahim (Agents lead) |
 | `dentai/plan/` | Planner, Canvas Analysis, Strategist, Roadmap Generator (Clinic plan) | Mohannad |
-| `dentai/llm/` | model routing, providers, caches, cost log | Ghandour (Routing/cost lead) |
-| `dentai/guardrails.py` | PII masking, injection and medical-advice screens | Ibrahim (Agents lead) |
-| `app/`, `api/`, `scripts/`, `web/` | Streamlit UI, FastAPI, React web app, demo and key check | Ghandour (UI/demo lead) |
+| `dentai/llm/` | model routing, providers, caches, cost log | Routing/cost lead |
+| `dentai/guardrails.py` | PII masking, injection and medical-advice screens | Brahim (Agents lead) |
+| `app/`, `api/`, `scripts/`, `web/` | Streamlit UI, FastAPI, React web app, demo and key check | UI/demo lead |
 | `eval/` | test sets, evaluation scripts, results | Mohannad |
-| `docs/`, `team/` | report outline, Part 2 notes, per-role task lists | Nutesh / everyone |
-
-Who built what, in detail: [team/WHO_BUILT_WHAT.md](team/WHO_BUILT_WHAT.md).
+| `docs/`, `team/` | report outline, Part 2 notes, per-role task lists | Part 2/report lead / everyone |
 
 **Pushing this repo:** Brahim pushed the initial commit covering his own part (Agents lead: Booking,
-Triage, Chat agents, orchestrator, calendar) plus Ghandour's part (routing/cost, Free mode, API, web
-app UI). Mohannad pushes the rest on top (his Clinic plan agents + evaluation, and Nutesh's RAG +
-Part 2/report work) from his own GitHub account, so both contributions show up in the repo's history.
+Triage, Chat agents, orchestrator, calendar) plus the Routing/cost and UI/demo parts (routing, Free
+mode, API, web app UI). Mohannad pushes the rest on top (his Clinic plan agents + evaluation, and the
+RAG + Part 2/report work), so both contributions show up in the repo's history.
 
 Working rules: [CONTRIBUTING.md](CONTRIBUTING.md).
