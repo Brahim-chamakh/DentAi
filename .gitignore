@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+vectorstore/
+.cache/
+logs/*.jsonl
+logs/*.db
+logs/*.csv
+.pytest_cache/
+.DS_Store
+*.egg-info/
+vectorstore_dt/
+data/corpus.zip
+data/corpus/
